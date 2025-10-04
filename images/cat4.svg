@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Curious cat portrait illustration">
+  <title>Curious portrait</title>
+  <rect width="100%" height="100%" fill="#fff8fb"/>
+  <g transform="translate(180,90)">
+    <rect x="0" y="0" width="440" height="360" rx="14" fill="#fff" stroke="#f6dbe7" stroke-width="6"/>
+    <circle cx="220" cy="160" r="90" fill="#ffeef5" stroke="#ffbcd8" stroke-width="6"/>
+    <circle cx="195" cy="145" r="12" fill="#333"/>
+    <circle cx="245" cy="145" r="12" fill="#333"/>
+    <path d="M200 180 q20 24 40 0" stroke="#6b4a4a" stroke-width="6" fill="none"/>
+  </g>
+</svg>
